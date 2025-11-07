@@ -1,0 +1,7 @@
+#setting.yml以外
+config/*
+!/config/setting.yml
+
+virtual_env
+logs/
+/src/__pycache__

@@ -1,0 +1,4 @@
+id:
+  guild_id: DISCORD_GUILD_ID   #DiscordのサーバーID
+  channel_id: DISCORDBOT_CHANNEL_ID #Botを動かすチャンネルID
+  parent_folder_id: GOOGLE_DRIVE_PARENT_FOLDER_ID   #GoogleDriveの親フォルダID
